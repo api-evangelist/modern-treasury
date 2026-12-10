@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Modern Treasury is a money movement platform unifying ACH, wires, RTP, checks, FX, and reconciliation across multiple bank partners. Operates as the financial operations system of record.
+Modern Treasury offers a single API that enables businesses to onboard customers, open fiat and stablecoin accounts, and move money across multiple payment rails. The platform includes built‑in compliance, KYC/KYB, ledgering, and reporting, allowing companies to automate pay‑ins, payouts, and account management without stitching together separate providers. It supports ACH, RTP, FedNow, wires, checks, push‑to‑card, and stablecoin transactions.
 
 **Areas:** Fintech · Payments · ACH · Wires · Treasury
 
@@ -72,7 +72,7 @@ Modern Treasury is a money movement platform unifying ACH, wires, RTP, checks, F
 
 Everything profiled for Modern Treasury is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/modern-treasury/](https://apis.io/providers/modern-treasury/)** — or go straight to one of the APIs or properties below.
 
-### APIs (44)
+### APIs (49)
 
 - [Modern Treasury AccountCapability API](https://apis.io/apis/modern-treasury/modern-treasury-accountcapability-api/) — The AccountCapability API from Modern Treasury — 1 operation(s) for accountcapability.
 - [Modern Treasury AccountCollectionFlow API](https://apis.io/apis/modern-treasury/modern-treasury-accountcollectionflow-api/) — The AccountCollectionFlow API from Modern Treasury — 2 operation(s) for accountcollectionflow.
@@ -110,14 +110,19 @@ Everything profiled for Modern Treasury is published on APIs.io rather than in t
 - [Modern Treasury Transaction API](https://apis.io/apis/modern-treasury/modern-treasury-transaction-api/) — The Transaction API from Modern Treasury — 2 operation(s) for transaction.
 - [Modern Treasury TransactionLineItem API](https://apis.io/apis/modern-treasury/modern-treasury-transactionlineitem-api/) — The TransactionLineItem API from Modern Treasury — 3 operation(s) for transactionlineitem.
 - [Modern Treasury Validation API](https://apis.io/apis/modern-treasury/modern-treasury-validation-api/) — The Validation API from Modern Treasury — 1 operation(s) for validation.
-- [Modern Treasury Invoice Line Item API](https://apis.io/apis/modern-treasury/modern-treasury-invoice-line-item-api/) — The Invoice Line Item API from Modern Treasury — 2 operation(s) for invoice line item.
-- [Modern Treasury Journal Entry API](https://apis.io/apis/modern-treasury/modern-treasury-journal-entry-api/) — The Journal Entry API from Modern Treasury — 2 operation(s) for journal entry.
-- [Modern Treasury Ledger Account API](https://apis.io/apis/modern-treasury/modern-treasury-ledger-account-api/) — The Ledger Account API from Modern Treasury — 2 operation(s) for ledger account.
-- [Modern Treasury Ledger Entry API](https://apis.io/apis/modern-treasury/modern-treasury-ledger-entry-api/) — The Ledger Entry API from Modern Treasury — 2 operation(s) for ledger entry.
-- [Modern Treasury Legal Entity API](https://apis.io/apis/modern-treasury/modern-treasury-legal-entity-api/) — The Legal Entity API from Modern Treasury — 3 operation(s) for legal entity.
-- [Modern Treasury Line Item API](https://apis.io/apis/modern-treasury/modern-treasury-line-item-api/) — The Line Item API from Modern Treasury — 2 operation(s) for line item.
-- [Modern Treasury Payment Flow API](https://apis.io/apis/modern-treasury/modern-treasury-payment-flow-api/) — The Payment Flow API from Modern Treasury — 2 operation(s) for payment flow.
-- [Modern Treasury Virtual Account API](https://apis.io/apis/modern-treasury/modern-treasury-virtual-account-api/) — The Virtual Account API from Modern Treasury — 2 operation(s) for virtual account.
+- [Modern Treasury Case API](https://apis.io/apis/modern-treasury/modern-treasury-case-api/) — The Case API from Modern Treasury, for case.
+- [Modern Treasury Embeddable Flow API](https://apis.io/apis/modern-treasury/modern-treasury-embeddableflow-api/) — The EmbeddableFlow API from Modern Treasury, for embeddableflow.
+- [Modern Treasury Identification API](https://apis.io/apis/modern-treasury/modern-treasury-identification-api/) — The Identification API from Modern Treasury, for identification.
+- [Modern Treasury Legal Entity Association API](https://apis.io/apis/modern-treasury/modern-treasury-legalentityassociation-api/) — The LegalEntityAssociation API from Modern Treasury, for legalentityassociation.
+- [Modern Treasury Virtual Account Setting API](https://apis.io/apis/modern-treasury/modern-treasury-virtualaccountsetting-api/) — The VirtualAccountSetting API from Modern Treasury, for virtualaccountsetting.
+- [Modern Treasury Invoice Line Item API](https://apis.io/apis/modern-treasury/modern-treasury-invoice-line-item-api/) — The Invoice Line Item API from Modern Treasury, for invoice line item.
+- [Modern Treasury Journal Entry API](https://apis.io/apis/modern-treasury/modern-treasury-journal-entry-api/) — The Journal Entry API from Modern Treasury, for journal entry.
+- [Modern Treasury Ledger Account API](https://apis.io/apis/modern-treasury/modern-treasury-ledger-account-api/) — The Ledger Account API from Modern Treasury, for ledger account.
+- [Modern Treasury Ledger Entry API](https://apis.io/apis/modern-treasury/modern-treasury-ledger-entry-api/) — The Ledger Entry API from Modern Treasury, for ledger entry.
+- [Modern Treasury Legal Entity API](https://apis.io/apis/modern-treasury/modern-treasury-legal-entity-api/) — The Legal Entity API from Modern Treasury, for legal entity.
+- [Modern Treasury Line Item API](https://apis.io/apis/modern-treasury/modern-treasury-line-item-api/) — The Line Item API from Modern Treasury, for line item.
+- [Modern Treasury Payment Flow API](https://apis.io/apis/modern-treasury/modern-treasury-payment-flow-api/) — The Payment Flow API from Modern Treasury, for payment flow.
+- [Modern Treasury Virtual Account API](https://apis.io/apis/modern-treasury/modern-treasury-virtual-account-api/) — The Virtual Account API from Modern Treasury, for virtual account.
 
 ### Published properties
 
@@ -166,6 +171,12 @@ Data models expressed in JSON Structure.
 
 - [Modern Treasury Structure](https://apis.io/json-structure/modern-treasury/modern-treasury-structure/)
 
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Modern Treasury Context](https://apis.io/jsonld/modern-treasury/modern-treasury-context/)
+
 #### Collections (45)
 
 Postman and Open Collection request collections.
@@ -197,11 +208,12 @@ Postman and Open Collection request collections.
 - [Modern Treasury AccountCapability LedgerAccount API](https://apis.io/collections/modern-treasury/open-modern-treasury-ledgeraccount-api/)
 - …and 20 more published on APIs.io
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Modern Treasury — jsonschema rules](https://apis.io/rules/modern-treasury/modern-treasury-jsonschema-spectral-rules/)
+- [Modern Treasury API Rules](https://apis.io/rules/modern-treasury/modern-treasury-rules/)
 
 #### Security (4)
 
@@ -235,29 +247,32 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.moderntreasury.com/)
+- [Documentation](https://docs.moderntreasury.com/)
 - [Getting started](https://docs.moderntreasury.com/platform/reference/getting-started)
+- [API reference](https://docs.moderntreasury.com/platform/reference)
 - [Pricing](https://www.moderntreasury.com/pricing)
 - [Changelog](https://docs.moderntreasury.com/platform/changelog)
 - [Blog](https://www.moderntreasury.com/newsroom)
 - [Security](https://www.moderntreasury.com/security)
+- [Compliance](https://www.moderntreasury.com/security)
 - [Terms of service](https://www.moderntreasury.com/legal/terms-of-use)
 - [Privacy policy](https://www.moderntreasury.com/privacy)
 - [GitHub](https://github.com/Modern-Treasury)
 
 ## API Evangelist rating
 
-**Kin Score 40.9** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 44.6** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 64.3 |
-| Contract quality | 51.0 |
+| Contract quality | 56.6 |
 | Contract governance | 9.8 |
-| Operational transparency | 26.3 |
-| Developer ergonomics | 29.8 |
-| Access clarity | 39.5 |
+| Operational transparency | 33.3 |
+| Developer ergonomics | 35.7 |
+| Access clarity | 40.4 |
 
-**Agent readiness 32.9** — agent-ready
+**Agent readiness 35.0** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -268,7 +283,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | verified |
 | Error Semantics | verified |
-| OpenAPI Examples | — |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -282,6 +297,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | paginated |
 | Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 27.7** — Payments
 
