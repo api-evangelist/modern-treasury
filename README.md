@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Modern Treasury offers a single API that enables businesses to onboard customers, open fiat and stablecoin accounts, and move money across multiple payment rails. The platform includes built‑in compliance, KYC/KYB, ledgering, and reporting, allowing companies to automate pay‑ins, payouts, and account management without stitching together separate providers. It supports ACH, RTP, FedNow, wires, checks, push‑to‑card, and stablecoin transactions.
+Modern Treasury provides a comprehensive financial API platform that lets businesses onboard customers, open both fiat and stablecoin accounts, and move money across a wide range of payment rails. The service includes built‑in compliance, KYC/KYB, ledgering, and detailed reporting, enabling automation of pay‑ins, payouts, and account management without needing multiple providers. It supports ACH, RTP, FedNow, wires, checks, push‑to‑card, and stablecoin transactions, offering a unified solution for modern financial operations.
 
 **Areas:** Fintech · Payments · ACH · Wires · Treasury
 
@@ -128,13 +128,19 @@ Everything profiled for Modern Treasury is published on APIs.io rather than in t
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Modern Treasury Webhooks](https://apis.io/asyncapis/modern-treasury/modern-treasury-webhooks/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Modern Treasury Agentic Access](https://apis.io/agentic-access/modern-treasury/modern-treasury-agentic-access/)
 
-#### JSON Schema (154)
+#### JSON Schema (161)
 
 The data models the API reads and writes.
 
@@ -160,10 +166,10 @@ The data models the API reads and writes.
 - [bulk_request](https://apis.io/schemas/modern-treasury/modern-treasury-bulk-request/)
 - [bulk_request_create_request](https://apis.io/schemas/modern-treasury/modern-treasury-bulk-request-create-request/)
 - [bulk_result](https://apis.io/schemas/modern-treasury/modern-treasury-bulk-result/)
+- [case](https://apis.io/schemas/modern-treasury/modern-treasury-case/)
+- [case_resolve_request](https://apis.io/schemas/modern-treasury/modern-treasury-case-resolve-request/)
 - [child_legal_entity](https://apis.io/schemas/modern-treasury/modern-treasury-child-legal-entity/)
-- [child_legal_entity_create](https://apis.io/schemas/modern-treasury/modern-treasury-child-legal-entity-create/)
-- [connection](https://apis.io/schemas/modern-treasury/modern-treasury-connection/)
-- …and 129 more published on APIs.io
+- …and 136 more published on APIs.io
 
 #### JSON Structure (1)
 
